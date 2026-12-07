@@ -83,3 +83,9 @@ MyBSPD-backups/*
 
 *.log
 *.raw
+*/Model
+*/Documentation
+
+
+*.drl
+*.gbr
